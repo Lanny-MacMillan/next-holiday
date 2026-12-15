@@ -256,7 +256,7 @@ export default function TasksPage({ config }: { config: TaskPageConfig }) {
   if (!homeInitialized && !holidayData?.tasks) {
     return (
       <div
-        className={`min-h-screen ${config.gradientClass} flex items-center justify-center`}
+        className={`flex-1 ${config.gradientClass} flex items-center justify-center`}
       >
         <div className="text-center">
           <div
@@ -313,7 +313,7 @@ export default function TasksPage({ config }: { config: TaskPageConfig }) {
 
   return (
     <div
-      className={`min-h-screen ${config.gradientClass} flex flex-col items-center p-4 sm:p-8 font-sans`}
+      className={`flex-1 ${config.gradientClass} flex flex-col items-center p-4 sm:p-8 font-sans`}
     >
       <HolidayPageHeader
         title={config.title}

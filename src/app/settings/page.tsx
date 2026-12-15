@@ -615,7 +615,7 @@ export default function SettingsPage() {
     localSettings.notifications.inviteNotifications;
 
   return (
-    <div className="min-h-screen christmas-settings-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
+    <div className="flex-1 christmas-settings-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
       {/* Loading Overlay */}
       {isSavingHoliday && (
         <div className="fixed inset-0 bg-black/50 dark:bg-black/70 z-50 flex items-center justify-center backdrop-blur-sm">

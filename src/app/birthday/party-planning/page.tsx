@@ -365,7 +365,7 @@ export default function BirthdayPartyPlanningPage() {
   const deleteConfig = getDeleteConfig('tasks');
 
   return (
-    <div className="min-h-screen birthday-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
+    <div className="flex-1 birthday-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
       <HolidayPageHeader
         title="Party Planning"
         backHref="/birthday"

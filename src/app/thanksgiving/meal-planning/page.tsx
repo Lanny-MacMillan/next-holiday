@@ -341,7 +341,7 @@ export default function ThanksgivingMealPlanningPage() {
   // Show loading only if home data is not initialized
   if (!homeInitialized) {
     return (
-      <div className="min-h-screen thanksgiving-gradient flex items-center justify-center">
+      <div className="flex-1 thanksgiving-gradient flex items-center justify-center">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-amber-500 mx-auto mb-4"></div>
           <p className="text-gray-600 dark:text-gray-300">
@@ -357,7 +357,7 @@ export default function ThanksgivingMealPlanningPage() {
   const completedTasks = sortedTasks.filter((task: any) => task.isCompleted);
 
   return (
-    <div className="min-h-screen thanksgiving-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
+    <div className="flex-1 thanksgiving-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
       <HolidayPageHeader
         title="Meal Planning"
         backHref="/thanksgiving"

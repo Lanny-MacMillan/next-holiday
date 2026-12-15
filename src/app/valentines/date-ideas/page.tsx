@@ -305,7 +305,7 @@ export default function ValentinesDateIdeasPage() {
   }).fields;
 
   return (
-    <div className="min-h-screen valentines-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
+    <div className="flex-1 valentines-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
       <HolidayPageHeader
         title="Date Ideas"
         backHref="/valentines"

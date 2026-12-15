@@ -85,7 +85,7 @@ export default function UserSetupHandler({
   }
 
   return (
-    <div className="min-h-screen christmas-gradient flex items-center justify-center">
+    <div className="flex-1 christmas-gradient flex items-center justify-center">
       <div className="text-center">
         {isSettingUp ? (
           <>
