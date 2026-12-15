@@ -41,7 +41,7 @@ export default function Toast({
   return (
     <div className="fixed top-0 left-0 right-0 z-[9999] animate-in slide-in-from-top-2 duration-300">
       <div
-        className={`${bgColor} text-white px-4 sm:px-6 py-3 flex items-center space-x-3 w-full shadow-xl border-b border-white/20`}
+        className={`${bgColor} text-white px-4 sm:px-6 pb-3 pt-[calc(0.75rem+env(safe-area-inset-top))] flex items-center space-x-3 w-full shadow-xl border-b border-white/20`}
       >
         <span className="text-lg sm:text-xl font-bold">{icon}</span>
         <span className="flex-1 text-sm sm:text-base font-medium">{message}</span>

@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import './globals.css';
 import { ReduxProvider } from '@/store/provider';
@@ -11,9 +11,19 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.next-holiday.com'),
   title: 'Next Holiday',
   description: 'Plan your holidays with ease',
+  applicationName: 'Next Holiday',
+  appleWebApp: {
+    capable: true,
+    title: 'Next Holiday',
+    statusBarStyle: 'default',
+  },
+  icons: {
+    apple: '/icon-180.png',
+  },
   authors: [{ name: 'Lanny MacMillan' }],
   other: {
     'article:author': 'Lanny MacMillan',
+    'apple-mobile-web-app-capable': 'yes',
   },
   openGraph: {
     title: 'Next Holiday',
@@ -38,6 +48,13 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+  themeColor: '#faf5ff',
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   // Server-side env check (only logs on server, not exposed to client)
   if (typeof window === 'undefined') {
@@ -47,7 +64,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link
           href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap"
           rel="stylesheet"
