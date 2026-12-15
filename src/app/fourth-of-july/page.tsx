@@ -50,7 +50,7 @@ export default function FourthOfJulyPage() {
   // Show message if holiday doesn't exist
   if (!holidayId) {
     return (
-      <div className="min-h-screen fourth-of-july-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
+      <div className="flex-1 fourth-of-july-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
         <HolidayHeader
           holidayName="Fourth of July"
           description="Celebrate independence and freedom!"
@@ -129,7 +129,7 @@ export default function FourthOfJulyPage() {
   }
 
   return (
-    <div className="min-h-screen fourth-of-july-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
+    <div className="flex-1 fourth-of-july-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
       <HolidayHeader
         holidayName="Fourth of July"
         description="Celebrate independence and freedom!"

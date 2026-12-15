@@ -265,7 +265,7 @@ export default function DailyPrinciplesPage() {
   // Show loading only if home data is not initialized
   if (isLoading) {
     return (
-      <div className="min-h-screen kwanzaa-gradient flex items-center justify-center">
+      <div className="flex-1 kwanzaa-gradient flex items-center justify-center">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-red-500 mx-auto mb-4"></div>
           <p className="text-gray-600 dark:text-gray-300">
@@ -281,7 +281,7 @@ export default function DailyPrinciplesPage() {
   const completedTasks = sortedTasks.filter((task: any) => task.isCompleted);
 
   return (
-    <div className="min-h-screen kwanzaa-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
+    <div className="flex-1 kwanzaa-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
       <HolidayPageHeader
         title="Daily Principle Tracker"
         backHref="/kwanzaa"

@@ -193,7 +193,7 @@ export default function AddressBookPage() {
 
   if (loading) {
     return (
-      <div className="min-h-screen address-book-gradient flex items-center justify-center">
+      <div className="flex-1 address-book-gradient flex items-center justify-center">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-pink-500 mx-auto mb-4"></div>
           <p className="text-gray-600 dark:text-gray-300">Loading contacts...</p>
@@ -226,7 +226,7 @@ export default function AddressBookPage() {
     : {};
 
   return (
-    <div className="min-h-screen address-book-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
+    <div className="flex-1 address-book-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
       <HolidayPageHeader
         title="Address Book"
         backHref="/"

@@ -204,7 +204,7 @@ export default function CardsPage({ config }: { config: CardPageConfig }) {
 
   return (
     <div
-      className={`min-h-screen ${config.gradientClass} flex flex-col items-center p-4 sm:p-8 font-sans`}
+      className={`flex-1 ${config.gradientClass} flex flex-col items-center p-4 sm:p-8 font-sans`}
     >
       <HolidayPageHeader
         title={config.title}
