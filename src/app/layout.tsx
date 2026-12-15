@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Lanny MacMillan' }],
   other: {
     'article:author': 'Lanny MacMillan',
+    'apple-mobile-web-app-capable': 'yes',
   },
   openGraph: {
     title: 'Next Holiday',

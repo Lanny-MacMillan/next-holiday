@@ -62,5 +62,6 @@ describe('RootLayout', () => {
       statusBarStyle: 'default',
     });
     expect(metadata.icons).toEqual({ apple: '/icon-180.png' });
+    expect(metadata.other).toMatchObject({ 'apple-mobile-web-app-capable': 'yes' });
   });
 });
