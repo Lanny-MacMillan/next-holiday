@@ -118,7 +118,7 @@ export default function AppContent({ children }: AppContentProps) {
         <>
           <button
             onClick={() => setShowPerformanceDashboard(true)}
-            className="fixed bottom-4 right-4 z-[9998] bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transition-colors"
+            className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-4 z-[9998] bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg transition-colors"
             title="Open Performance Dashboard"
           >
             Metrics

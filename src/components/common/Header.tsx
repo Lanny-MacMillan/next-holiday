@@ -58,7 +58,7 @@ export default function Header() {
   return (
     <>
       <header
-        className="shadow-sm border-b border-gray-200 dark:border-gray-700"
+        className="shadow-sm border-b border-gray-200 dark:border-gray-700 pt-[env(safe-area-inset-top)]"
         style={{
           backgroundColor: isDarkMode ? 'rgb(10, 8, 15)' : 'rgb(250, 245, 255)',
         }}

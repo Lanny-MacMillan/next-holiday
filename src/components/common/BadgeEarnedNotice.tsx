@@ -31,7 +31,7 @@ export default function BadgeEarnedNotice() {
   return (
     <div
       role="status"
-      className="fixed bottom-4 left-1/2 z-[9999] flex w-[calc(100%-2rem)] max-w-md -translate-x-1/2 items-center gap-3 rounded-lg bg-emerald-800 px-4 py-3 text-white shadow-xl"
+      className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] left-1/2 z-[9999] flex w-[calc(100%-2rem)] max-w-md -translate-x-1/2 items-center gap-3 rounded-lg bg-emerald-800 px-4 py-3 text-white shadow-xl"
     >
       <p className="flex-1 text-sm font-medium">
         {names.length === 1 ? 'Badge earned: ' : 'Badges earned: '}
