@@ -183,3 +183,8 @@ describe('Login', () => {
     expect(screen.queryByRole('dialog')).toBeNull();
   });
 });
+
+it('fills the visible screen height so the card stays centred', () => {
+  const { container } = render(<Login />);
+  expect(container.firstChild).toHaveClass('min-h-dvh');
+});
