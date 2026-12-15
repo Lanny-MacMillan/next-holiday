@@ -58,7 +58,7 @@ export function HolidayPageTemplate({
 
   return (
     <div
-      className={`min-h-screen ${gradientClass} flex flex-col items-center p-4 sm:p-8 font-sans`}
+      className={`flex-1 ${gradientClass} flex flex-col items-center p-4 sm:p-8 font-sans`}
     >
       <HolidayHeader holidayName={holidayName} description={description} />
 

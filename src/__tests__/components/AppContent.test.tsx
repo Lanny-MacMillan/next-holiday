@@ -160,4 +160,12 @@ describe('AppContent', () => {
       expect(screen.queryByText('close-dashboard')).not.toBeInTheDocument();
     });
   });
+
+  it('fits the header and page into the visible screen height', async () => {
+    mount();
+    await act(async () => {});
+    const shell = screen.getByText('header').parentElement!;
+    expect(shell).toHaveClass('flex', 'min-h-dvh', 'flex-col');
+    expect(shell).toContainElement(screen.getByText('page body'));
+  });
 });

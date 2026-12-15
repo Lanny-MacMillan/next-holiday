@@ -91,7 +91,7 @@ export default function HomeContent({ homeData }: HomeContentProps) {
   // Show loading state while fetching data
   if (isLoading) {
     return (
-      <div className="min-h-screen christmas-gradient flex items-center justify-center">
+      <div className="flex-1 christmas-gradient flex items-center justify-center">
         <div className="text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-green-500 mx-auto mb-4"></div>
           <p className="text-gray-600 dark:text-gray-300">
@@ -103,7 +103,7 @@ export default function HomeContent({ homeData }: HomeContentProps) {
   }
 
   return (
-    <div className="min-h-screen christmas-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
+    <div className="flex-1 christmas-gradient flex flex-col items-center p-4 sm:p-8 font-sans">
       <HolidayHeader
         holidayName="Next Holiday"
         description="Plan your holidays, stay organized, and have fun!"
