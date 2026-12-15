@@ -15,7 +15,7 @@ jest.mock('@/components/AppContent', () => ({
   default: ({ children }: any) => children,
 }));
 
-import RootLayout from '@/app/layout';
+import RootLayout, { metadata, viewport } from '@/app/layout';
 
 const env = { ...process.env };
 const render = () =>
@@ -49,5 +49,18 @@ describe('RootLayout', () => {
 
   it('renders the page inside the layout', () => {
     expect(render()).toContain('<p>page</p>');
+  });
+
+  it('lets the installed app draw under the notch in the page colour', () => {
+    expect(viewport).toMatchObject({ viewportFit: 'cover', themeColor: '#faf5ff' });
+  });
+
+  it('sets up the home screen app on iOS', () => {
+    expect(metadata.appleWebApp).toEqual({
+      capable: true,
+      title: 'Next Holiday',
+      statusBarStyle: 'default',
+    });
+    expect(metadata.icons).toEqual({ apple: '/icon-180.png' });
   });
 });
